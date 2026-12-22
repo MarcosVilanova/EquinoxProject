@@ -1,0 +1,44 @@
+﻿@{
+    ViewData["Title"] = "About";
+}
+
+<h1>@ViewData["Title"]</h1>
+<p>Equinox Project is an open-source ASP.NET application for managing customers. Here is what you can do with it.</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <h2>Customer management</h2>
+        <ul>
+            <li>List customers and view their details</li>
+            <li>Register, edit and remove customers</li>
+            <li>Name, e-mail and birth date are validated, and customers must be at least 18 years old</li>
+        </ul>
+    </div>
+    <div class="col-md-6">
+        <h2>Change history</h2>
+        <ul>
+            <li>Every registration, update and removal is stored as an event</li>
+            <li>Each customer's history shows what changed, when and by whom</li>
+        </ul>
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-6">
+        <h2>Accounts and permissions</h2>
+        <ul>
+            <li>Create an account and log in</li>
+            <li>Anyone can view customers and their history</li>
+            <li>Registering and editing customers requires the write permission, and removing them requires the remove permission</li>
+        </ul>
+    </div>
+    <div class="col-md-6">
+        <h2>REST API</h2>
+        <ul>
+            <li>The same customer operations are available through a separate API service</li>
+            <li>Protected operations use JWT authentication</li>
+            <li>Interactive documentation with Swagger UI</li>
+        </ul>
+    </div>
+</div>
+
+<p><a asp-controller="Customer" asp-action="Index" class="btn btn-primary">View customers</a></p>
